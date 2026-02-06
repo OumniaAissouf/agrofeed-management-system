@@ -1,0 +1,10 @@
+ const dateFin = new Date(dateDebut);
+                    dateFin.setDate(dateFin.getDate() + 7); kifach anbedelha f affichage $maxDe = Consommation::where('souche_id', $validatedData['souche_id'])
+    ->where('version', $validatedData['version'])
+    ->max('de');
+    $date_debut = Carbon::parse($validatedData['date_debut']);
+
+    // Ajoutez la valeur maximale de "De" à la date de début
+    $date_fin = $date_debut->addDays($maxDe); // Cela ajoute les jours de "De" à la date de début
+
+kifach nbedlha f affichage
